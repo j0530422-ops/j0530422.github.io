@@ -1,0 +1,211 @@
+header, nav, main, footer { display: block; }
+body { background-color: #330000;
+       font-family: Verdana, Arial, sans-serif;
+}
+/*top and side bar on page*/
+#wrapper { width: 960px;
+           margin: auto;
+		   background-color: #fffdf9;
+		   color: #0d4b75;
+		   box-shadow: 5px 5px 5px #000000;
+}
+/* first headline styles*/
+h1 { background-image: url(../images/logo.png);
+     background-repeat: no-repeat;
+     background-color: #fffdf9;
+	 height: 110px;
+	 font-family: Georgia, "Times New Roman", serif;
+	 font-size: 4.5em;
+     padding-left: 220px;
+	 padding-top: 20px;
+	 text-shadow: 3px 3px 3px #90745D;
+	 margin-bottom: 0;
+}
+/*navigation settings */
+nav { padding-top: 10px;
+      float: left;
+      width: 200px; 
+}
+nav ul { list-style-type: none; 
+       padding-left: 20px;
+	 }
+nav li { padding-bottom: 5px;
+       font-weight: bold;
+}
+nav a { text-decoration: none; }
+nav a:link { color: #ff3500; }
+nav a:visited{ color: #90745D; }
+nav a:hover { color: #000000; }
+
+
+main { background-color: #FFFFCC;
+          margin-left: 200px;
+          padding: 1px 20px 20px 20px;   
+		  min-height: 300px;
+}
+main img { float: right;
+              padding: 20px;
+}
+/* closing copywrite style */
+footer { background-color: #FFFFCC;
+       margin-left: 200px;
+       padding: 20px;
+       text-align: center;
+	   font-size: small;
+	   font-style: italic;
+}
+
+main{
+       overflow: auto;
+}
+
+.exterior-img{
+       max-width: 340px;
+       height: auto;
+       border: 2px solid #90745D;
+       border-radius: 6px;
+}
+
+.reservation-form, main form {
+       display: block;
+       max-width: 450px;
+       margin-top: 15px;
+       padding: 20px;
+       background-color: #fffdf9;
+       border: 2px solid #90745D;
+       border-radius: 6px;
+}
+.reservation-form label,
+main form label{
+       display: block;
+       margin-top: 12px;
+       margin-bottom: 5px;
+       font-weight: bold;
+       color: #0d4b75;
+}
+
+.reservation-form input,
+.reservation-form select,
+main form input,
+main form select{
+       display: block;
+       width: 100%;
+       box-sizing: border-box;
+       padding: 8px;
+       font-family: Verdana, Arial, sans-serif;
+       font-size: 0.95em;
+       border: 1px solid #90745D;
+       border-radius: 4px;
+       background-color: #ffffff;
+       color: #330000;
+}
+
+.btn-submit,
+main form button{
+       display: block;
+       width: 100%;
+       margin-top: 18px;
+       padding: 10px 16px;
+       font-family: Verdana, Arial, sans-serif;
+       font-size: 1em;
+       font-weight: bold;
+       background-color: #ff3500;
+       color: #fffdf9;
+       border: none;
+       border-radius: 4px;
+       cursor: pointer;
+}
+
+.btn-submit:hover,
+main form button:hover{
+       background-color: #330000;
+}
+
+.room-table {
+       width: 100%;
+       border-collapse: collapse;
+       margin: 15px 0 20px 0;
+       background-color: #fffdf9;
+}
+
+.room-table th,
+.room-table td {
+       border: 1px solid #90745D;
+       padding: 10px 12px;
+       text-align: left;
+}
+
+.room-table th{
+       background-color: #90745D;
+       color: #fffdf9;
+       font-weight: bold;
+}
+
+.room-table tr:nth-child(even) {
+       background-color: #FFFFCC;
+}
+
+@media (max-width: 768px){
+       #wrapper {
+              width: 100%;
+              box-shadow: none;
+       }
+
+       h1 {
+              font-size: 2.2em;
+              height: auto;
+              padding: 25px 10px;
+              text-align: center;
+              background-size: center;
+              background-position: center;
+       }
+
+       nav  {
+              float: none;
+              width: 100%;
+              padding-top: 0;
+       }
+
+       nav ul {
+              padding-left: 0;
+              margin: 0;
+       }
+
+       nav li {
+              border-bottom: 1px solid #90745D;
+              padding-bottom: 0;
+       }
+
+       nav a {
+              display: block;
+              padding: 12px 15px;
+              text-align: center;
+       }
+
+       main,
+       footer {
+              margin-left: 0;
+              padding: 15px;
+       }
+
+       main img,
+       .exterior-img {
+              float: none;
+              display: block;
+              max-width: 100%;
+              width: 100%;
+              height: auto;
+              padding: 10px 0;
+              box-sizing: border-box;
+       }
+
+       .room-table {
+              display: block;
+              overflow-x: auto;
+       }
+
+       header img {
+              display: block;
+              margin: 10px auto;
+       }
+}

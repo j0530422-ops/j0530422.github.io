@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="eng">
+<head>
+	<title>The Koi Palace / Reservations</title>
+	<meta charset="utf">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Resevation page. Book you're stay with us.">
+	<link href="styles/styles.css" rel="stylesheet">
+</head>
+<body>
+	<div id="wrapper">
+	<header>
+		<nav>
+			<ul> 
+				<li><a href = "index.html">Home</a></li>
+				<li><a href = "rooms/Koi_suite.html">Koi suite</a></li>
+				<li><a href = "rooms/honeymooners_suite.html">honeymooners suite</a></li>
+				<li><a href = "events/EventCal.html">Event Calender</a></li>
+				<li><a href = "contact.html">Contact</a></li>
+				<li><a href = "Reservations.html">Reservations</a></li>
+			</ul>
+		</nav>
+	</header>
+	<main class="container">
+		<h1>Reservations</h1>
+		<p>Complete the form below to reserve your room.</p>
+		
+		<form id="reservationForm" action="#" method="post" class="reservation-form">
+			<div class="form-group">
+				<label for="guestEmail">Email Address:</label>
+				<input type="email" id="guestEmail" name="guestEmail" placeholder="youremail@example.com" required>
+			</div>
+			<div class="form-group">
+				<label for="checkIn">Check-In Date:</label>
+				<input type="date" id="checkIn" name="checkIn" required>
+			</div>
+			<div class="form-group">
+				<label for="checkOut">Check-Out Date:</label>
+				<input type="date" id="checkOut" name="checkOut" required>
+			</div>
+			<div class="form-group">
+				<label for="roomtype">Select room type:</label>
+				<Select id="roomtype" name="roomtype" required>
+					<option value="" disabled selected>-- Choose a Room --</option>
+					<option value="koi">Koi Suite</option>
+					<option value="honey">Honeymooners</option>
+				</select>
+			</div>
+			<button type="submit" id="submitBtn" class="btn-submit">Submit Reservation</button>
+		</form>
+	</main>
+	<footer>
+	Copyright &copy; 2026<br>
+	<a href="mailto:j0530422@amarillocollege.com">Joby Hart</a>
+	</footer>
+	</div>
+</body>
+</html>
