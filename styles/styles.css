@@ -145,6 +145,35 @@ main form button:hover{
        background-color: #FFFFCC;
 }
 
+.event-countdown {
+       clear: both;
+       background-color: #fffdf9;
+       border: 2px solid #90745D;
+       border-radius: 6px;
+       padding: 15px 20px;
+       margin: 15px 0 25px 0;
+       max-width: 550px;
+       text-align: center;
+       box-shadow: 3px 3px 5px #90745D;
+}
+
+.event-countdown h4{
+       margin: 0;
+       margin-bottom: 10px;
+       color: #0d4b75;
+       font-family: Georgia, 'Times New Roman', serif;
+}
+
+#timer{
+       font-size: 1.25em;
+       font-weight: bold;
+       color: #330000;
+       background-color: #FFFFCC;
+       border: 1px solid #90745D;
+       border-radius: 4px;
+       padding: 10px;
+}
+
 @media (max-width: 768px){
        #wrapper {
               width: 100%;
